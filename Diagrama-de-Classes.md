@@ -1,0 +1,1 @@
+Diagrama com suas funcionalidades.
