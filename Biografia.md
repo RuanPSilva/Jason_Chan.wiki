@@ -9,7 +9,7 @@
 - Instituto Nacional de Arte Dramática**: Obteve um Bacharelado em Artes Dramáticas.
 - Televisão: 
   - Apresentador no Playhouse Disney
-  - Atuou como Cameron Wattanabe em **Power Rangers Tempestade Ninja.
+  - Atuou como Cameron Wattanabe em Power Rangers Tempestade Ninja.
   - Participou de várias séries em Singapura, incluindo:
     - My Sassy Neighbour
     - Six Weeks
@@ -21,6 +21,11 @@
 
 ## Suas participações em filmes
 - Filmes: 
-  - Apareceu em **Stealth: A Ameaça Invisível.
+  - Apareceu em Stealth: A Ameaça Invisível.
+  - Perfect Girl
+  - Dance of the Dragon
+  - The Leap Years
+  - Candy
+  - Jimammi Tofu 
 - Telefilmes: 
   - Recentemente atuou no telefilme alemão Love in the Lion City.
