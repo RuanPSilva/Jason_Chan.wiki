@@ -1,31 +1,18 @@
-# Jason Chan
+## Biografia
+- Nome: Jason Chan
+- Profissão: Artista e Ilustrador
+- Nacionalidade: Norte-americana
 
-## Quem é
-- **Origem**: Nascido na Malásia e mudou-se para Perth, Austrália, aos 5 anos.
-- **Educação**: Estudou medicina na Universidade da Austrália Ocidental e artes na Academia Ocidental de Artes Cênicas.
-- **Carreira Médica**: Trabalhou como médico de clínica geral antes de se dedicar integralmente à atuação.
+## Carreira
+- Jason Chan iniciou sua carreira como ilustrador freelance e rapidamente ganhou reconhecimento por seu estilo distinto. Ele se uniu à Riot Games, onde trabalhou em diversas artes conceituais e ilustrações para "League of Legends". Sua habilidade em criar personagens envolventes e ambientes detalhados ajudou a definir a identidade visual do jogo.
 
-## Quais seus trabalhos
-- Instituto Nacional de Arte Dramática**: Obteve um Bacharelado em Artes Dramáticas.
-- Televisão: 
-  - Apresentador no Playhouse Disney
-  - Atuou como Cameron Wattanabe em Power Rangers Tempestade Ninja.
-  - Participou de várias séries em Singapura, incluindo:
-    - My Sassy Neighbour
-    - Six Weeks
-    - Parental Guidance
-    - 9 Lives
-    - Mental
-    - The Secret Lives of Sorry Stars
-    - House of Harmony
+## Obras e Contribuições
+- League of Legends: Contribuiu com ilustrações e arte conceitual para diversos campeões e eventos do jogo.
+World of Warcraft: Também trabalhei em projetos relacionados à Blizzard, especialmente em “World of Warcraft”.
+Estilo e Influências
+Jason Chan é conhecido por seu uso de cores vibrantes e composição dinâmica. Seu trabalho incorpora frequentemente elementos de fantasia e mitologia, refletindo sua paixão por mundos imaginários.
 
-## Suas participações em filmes
-- Filmes: 
-  - Apareceu em Stealth: A Ameaça Invisível.
-  - Perfect Girl
-  - Dance of the Dragon
-  - The Leap Years
-  - Candy
-  - Jimammi Tofu 
-- Telefilmes: 
-  - Recentemente atuou no telefilme alemão Love in the Lion City.
+## Links Relevantes
+- ArtStation de Jason Chan - Portfólio online com suas obras.
+[Twitter de Jason Chan](https://twitter.com/jasonchanart) - Atualizações sobre seu trabalho e projetos.
+Riot Games - Artistas - Página com informações sobre a equipe artística da Riot.
