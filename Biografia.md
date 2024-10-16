@@ -26,5 +26,5 @@ Jason Chan permanece uma figura influente na indústria de jogos, usando sua art
 [Twitter de Jason Chan](https://twitter.com/jasonchanart) - Atualizações sobre seu trabalho e projetos.
 Riot Games - Artistas - Página com informações sobre a equipe artística da Riot.
 
-- Site com o portfolio do artista
+- Site com o portfólio do artista
  https://www.artstation.com/jasonchan
