@@ -21,7 +21,10 @@ O trabalho de Jason Chan é amplamente elogiado tanto pela crítica quanto pelos
 
 Jason Chan permanece uma figura influente na indústria de jogos, usando sua arte para criar experiências memoráveis e envolventes para jogadores em todo o mundo.
 
-# Links Relevantes
+# Links Refêrecias
 - ArtStation de Jason Chan - Portfólio online com suas obras.
 [Twitter de Jason Chan](https://twitter.com/jasonchanart) - Atualizações sobre seu trabalho e projetos.
 Riot Games - Artistas - Página com informações sobre a equipe artística da Riot.
+
+- Site com o portfolio do artista
+ https://www.artstation.com/jasonchan
