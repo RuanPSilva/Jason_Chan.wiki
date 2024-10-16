@@ -10,5 +10,3 @@ Nessa protótipo iremos fazer a ideia inicial do nosso app, que abordara os segu
 ## Tela com sua Biografia
 - Colocaremos a historia do artista e seus feitos na carreira junto com um carrosel que irá alterar as fotos e suas informações 
 
-## Tela referencias 
-- Nessa tela colocamos os sites que levam até as informações do Artista e links
