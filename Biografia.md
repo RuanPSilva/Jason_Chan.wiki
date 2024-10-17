@@ -9,9 +9,13 @@ Jason Chan iniciou sua carreira como ilustrador freelance, onde rapidamente ganh
 Além de seu trabalho na Riot, Chan também participou de projetos relacionados à Blizzard Entertainment, especialmente no icônico jogo "World of Warcraft", ampliando ainda mais sua influência na indústria.
 
 # Obras e Contribuições
+
 - League of Legends: Contribuiu com ilustrações e arte conceitual para diversos campeões, skins e eventos do jogo, ajudando a moldar a estética e a narrativa visual que ressoam com os fãs.
 
 - World of Warcraft: Atuou em projetos que envolveram a criação de arte e ilustrações que complementam o universo rico e expansivo do jogo.
+
+- The Sims 4: como dublador, contribuindo com vozes para alguns personagens do jogo. Sua atuação ajudou a dar vida aos Sims, proporcionando uma experiência mais imersiva e divertida para os jogadores. A franquia é conhecida por seu elenco diversificado de vozes, e a participação de Jason acrescentou variedade ao jogo.
+
 
 # Estilo e Influências
 Jason Chan é conhecido por seu uso de cores vibrantes e composições dinâmicas. Seu estilo frequentemente incorpora elementos de fantasia e mitologia, refletindo sua paixão por mundos imaginários. Através de suas obras, ele consegue transmitir emoções e contar histórias que capturam a imaginação do público. Influenciado por diversos aspectos da cultura pop, arte tradicional e design contemporâneo, Jason continua a evoluir como artista, sempre buscando novas formas de expressão.
