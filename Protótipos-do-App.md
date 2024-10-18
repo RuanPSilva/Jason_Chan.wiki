@@ -11,15 +11,16 @@
 
 - ## Tela Portifólio
  
- * Nessa tela haverá duas imagens e duas pequenas descrições, com usuário podendo interagir com elas   
+ * Nessa tela haverá duas imagens e dois títulos, com usuário podendo interagir com elas e conhecer um pouco mais sobre os jogos que Jason teve participações, no rodapé terá uma DashBoard com os botão que ao clicar serão direcionada para a tela anterior.  
 
 <img src ="https://github.com/user-attachments/assets/390ccf62-20ca-432c-9575-75f49df5a9a3" width ="400" height ="550">
 
 ## Tela com sua Biografia
 
-- Colocaremos a historia de vida e suas dificuldades que teve ao longo do caminho de sua carreira.
+- Colocaremos um pouco mais sobre sua vida pessoal e também o que teve ao longo do caminho de sua carreira, no rodapé terá uma DashBoard com os botões que ao clicar serão direcionadas para outras telas. 
 
-<img src ="https://github.com/user-attachments/assets/aac516d6-f314-4ed7-8086-13f512fc2eb6" width ="300" height ="500">
+<img src ="
+https://github.com/user-attachments/assets/7cc98154-eba4-41b9-ac3f-26e7705e479c" width ="300" height ="600">
 
 
 
