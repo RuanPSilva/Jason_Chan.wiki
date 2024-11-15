@@ -1,5 +1,8 @@
-## Tela carregamento
+# Aqui está todos os códigos que utilizamos e todos estão comentados para que ao lermos estendemos a sua funcionalidade
 
+
+# Tela carregamento
+``` javascript
 import 'package:flutter/material.dart';
 
 // Importação da página da tela principal (home_screen.dart)
@@ -78,9 +81,9 @@ class _GameHomeScreenState extends State<GameHomeScreen> {
     );
   }
 }
-
-## Tela Aplicativo
-
+```
+# Tela Aplicativo
+``` javascript
 import 'package:flutter/material.dart';
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:google_nav_bar/google_nav_bar.dart';
@@ -228,9 +231,9 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 }
-
-## Tela Biografia
-
+```
+# Tela Biografia
+``` javascript
 import 'package:flutter/material.dart';
 import 'package:google_nav_bar/google_nav_bar.dart';
 
@@ -569,9 +572,9 @@ class _BioScreenState extends State<BioScreen> {
         color: Color(0xff343334),
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 8.0, vertical: 15),
-         
-## Tela cartas
-
+```       
+# Tela cartas
+``` javascript
 import 'package:flutter/material.dart';
 import 'package:google_nav_bar/google_nav_bar.dart';
 
@@ -790,4 +793,4 @@ class _WorkScreenState extends State<WorkScreen> {
     );
   }
 }
-
+```
