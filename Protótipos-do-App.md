@@ -1,4 +1,4 @@
-## Nesse prototipo iremos fazer um aplicativo, que terá as informações de Jason chan. Nele terá as seguintes informações
+# Protótipo App  
 
 ## Tela Carregamento
 - Essa tela terá a função de carregamento que durará 5 segundos, e logo em seguida aparecera a tela de aplicativo.
