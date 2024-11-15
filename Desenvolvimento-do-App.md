@@ -1,4 +1,4 @@
-# Aqui está todos os códigos que utilizamos e todos estão comentados para que ao lermos estendemos a sua funcionalidade
+* ##  Aqui está todos os códigos que utilizamos, todos os códigos estão comentados para que ao lermos estendemos a sua funcionalidade
 
 
 # Tela carregamento
